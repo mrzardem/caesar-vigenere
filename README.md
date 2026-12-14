@@ -2,7 +2,7 @@
 
 Presentation: [https://docs.google.com/presentation/d/1M3hwT9xyTb01434qGU6QsM76bd5iKoEZ/edit?usp=sharing\&ouid=112197371489327024974\&rtpof=true\&sd=true](PASTE_LINK_HERE)
 
-Video: 
+Video: https://youtube.com/live/9jZqHXU6xU0?feature=share
 
 ## Overview
 
@@ -22,7 +22,7 @@ python main.py
 To run the tests:
 
 ```
-python run\_tests.py
+python run\\\\\\\_tests.py
 ```
 
 Both commands must be run from the project folder. No extra libraries are needed.
@@ -32,28 +32,28 @@ Both commands must be run from the project folder. No extra libraries are needed
 The project has two files:
 
 * `main.py` - the ciphers, reading/writing files and the menu
-* `run\_tests.py` - runs the tests and compares the results with the correct answers
+* `run\\\\\\\_tests.py` - runs the tests and compares the results with the correct answers
 
 Functions in `main.py`:
 
-* `shift\_letter(ch, shift)` - shifts one letter by `shift` positions in the alphabet. If it is not a letter, it returns it without changes
-* `caesar\_encrypt(text, key)` - encrypts text with Caesar, calls `shift\_letter` for every character
-* `caesar\_decrypt(text, key)` - decrypts Caesar by shifting back (`-key`)
-* `clean\_key(key)` - removes everything except letters from the Vigenere key and makes it uppercase
+* `shift\\\\\\\_letter(ch, shift)` - shifts one letter by `shift` positions in the alphabet. If it is not a letter, it returns it without changes
+* `caesar\\\\\\\_encrypt(text, key)` - encrypts text with Caesar, calls `shift\\\\\\\_letter` for every character
+* `caesar\\\\\\\_decrypt(text, key)` - decrypts Caesar by shifting back (`-key`)
+* `clean\\\\\\\_key(key)` - removes everything except letters from the Vigenere key and makes it uppercase
 * `vigenere(text, key, sign)` - the main Vigenere function, `sign = 1` encrypts, `sign = -1` decrypts
-* `vigenere\_encrypt(text, key)` - calls `vigenere` with `sign = 1`
-* `vigenere\_decrypt(text, key)` - calls `vigenere` with `sign = -1`
-* `do\_task(cipher, mode, key, text)` - chooses the right cipher and mode
-* `read\_task(path)` - reads the cipher, mode, key and text from a file
-* `write\_result(path, text)` - writes the result to a file
-* `show\_menu()` - prints the menu
-* `text\_mode(mode)` - asks the user for the cipher, text and key, then prints the result
-* `file\_mode()` - asks for input and output file names and processes the file
+* `vigenere\\\\\\\_encrypt(text, key)` - calls `vigenere` with `sign = 1`
+* `vigenere\\\\\\\_decrypt(text, key)` - calls `vigenere` with `sign = -1`
+* `do\\\\\\\_task(cipher, mode, key, text)` - chooses the right cipher and mode
+* `read\\\\\\\_task(path)` - reads the cipher, mode, key and text from a file
+* `write\\\\\\\_result(path, text)` - writes the result to a file
+* `show\\\\\\\_menu()` - prints the menu
+* `text\\\\\\\_mode(mode)` - asks the user for the cipher, text and key, then prints the result
+* `file\\\\\\\_mode()` - asks for input and output file names and processes the file
 * `main()` - the main loop of the program
 
-Function in `run\_tests.py`:
+Function in `run\\\\\\\_tests.py`:
 
-* `run\_test(n)` - runs test number `n` and checks if the answer is correct
+* `run\\\\\\\_test(n)` - runs test number `n` and checks if the answer is correct
 
 ## Algorithms
 
@@ -95,8 +95,8 @@ The key index `i` grows only on letters, so spaces and punctuation do not use ke
 ### Data structures
 
 * strings - for the text, the key and the result
-* list - the lines of the input file (`split("\\n")`)
-* tuple - `read\_task` returns 4 values at once
+* list - the lines of the input file (`split("\\\\\\\\n")`)
+* tuple - `read\\\\\\\_task` returns 4 values at once
 
 ## Input file format
 
@@ -110,7 +110,7 @@ Hello, World!    <- text (can be more than one line)
 ## Tests
 
 There are 12 tests. Input files are in `tests/input`, correct answers are in `tests/output`.
-`run\_tests.py` runs every input file and compares the result with the answer.
+`run\\\\\\\_tests.py` runs every input file and compares the result with the answer.
 
 |Test|Cipher|Key|What it checks|
 |-|-|-|-|
@@ -148,6 +148,4 @@ Tests:
 
 * Add the Russian alphabet
 * Add more ciphers
-
-
 
