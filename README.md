@@ -1,6 +1,6 @@
 # String Encryption / Decryption
 
-Presentation: [presentation]([PASTE_LINK_HERE](https://docs.google.com/presentation/d/1M3hwT9xyTb01434qGU6QsM76bd5iKoEZ/edit?usp=sharing\&ouid=112197371489327024974\&rtpof=true\&sd=true))
+Presentation: [presentation]([PASTE_LINK_HERE](https://docs.google.com/presentation/d/1M3hwT9xyTb01434qGU6QsM76bd5iKoEZ/edit?usp=drivesdk&ouid=112197371489327024974&rtpof=true&sd=true))
 
 Video: https://youtube.com/live/9jZqHXU6xU0?feature=share
 
